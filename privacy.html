@@ -28,13 +28,13 @@
     <div class="inner">
       <a class="brand" href="index.html"><img src="icon.png" alt="BellyHIIT" />BellyHIIT</a>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective date: 18 December 2026 · Published by BellyFed Sdn. Bhd.</p>
+      <p class="meta">Effective date: 20 December 2026 · Published by BellyFed Sdn. Bhd.</p>
     </div>
   </header>
   <main>
     <section>
       <h2>1. Summary</h2>
-      <p>BellyHIIT works offline by default without an account. We do not include third-party advertising networks, behavioral analytics SDKs, or cross-app trackers. We never sell your personal information.</p>
+      <p>BellyHIIT works offline by default without an account. Version 1.0.0 does not include third-party advertising networks, behavioral analytics SDKs, or cross-app trackers. Starting in version 1.1.0, BellyHIIT includes Google AdMob ads as described in Section 5 below; optional personalized ads (when enabled through your consent) process advertising identifiers under <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">Google's partner privacy terms</a>. We never sell your workout or sync data.</p>
     </section>
 
     <section>
@@ -54,11 +54,22 @@
 
     <section>
       <h2>4. Data sharing and security</h2>
-      <p>All optional sync traffic uses HTTPS encryption in transit. We do not share your email address or workout records with advertisers, data brokers, or third-party marketing services.</p>
+      <p>All optional sync traffic uses HTTPS encryption in transit. We do not share your email address or workout records with advertisers, data brokers, or third-party marketing services. Starting in version 1.1.0, ad requests are handled directly by Google AdMob as described below.</p>
+    </section>
+
+    <section id="advertising">
+      <h2>5. Advertising and consent (starting in v1.1.0)</h2>
+      <p>Version 1.0.0 contains no advertising SDKs. Starting in version 1.1.0, BellyHIIT displays Google AdMob banner ads on the Plan Library and Progress History screens and an interstitial ad after completing a non-rest workout (at most once every 15 minutes). Ads are not shown during active workouts, exercise details, the Today screen, or onboarding. Your workout history, training goals, effort ratings, and optional sync email are never sent to Google AdMob.</p>
+      <ul>
+        <li><strong>Google AdMob:</strong> When ads are enabled, Google's Mobile Ads SDK may collect and process technical and ad-related data such as IP address (which can estimate general location), device and app information, ad interaction and diagnostic data, and advertising identifiers where permitted. Learn more in <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer">Google Advertising Technologies</a>.</li>
+        <li><strong>Google User Messaging Platform (UMP) consent:</strong> Before initializing ads, BellyHIIT checks consent status with Google UMP and shows a consent form where required by law (for example, in the EEA, UK, or Switzerland). Depending on your region, consent selections, and device settings, ads may be personalized or non-personalized (you may choose non-personalized ads where offered).</li>
+        <li><strong>iOS App Tracking Transparency (ATT):</strong> Starting in version 1.1.0 on iOS, BellyHIIT requests permission via Apple's App Tracking Transparency prompt before accessing the Identifier for Advertisers (IDFA) and uses Apple SKAdNetwork identifiers for ad attribution. You can decline tracking or change your choice anytime in iOS <strong>Settings → Privacy &amp; Security → Tracking</strong>.</li>
+        <li><strong>Android Advertising ID (<code>AD_ID</code>):</strong> Starting in version 1.1.0 on Android, BellyHIIT declares the Google Play services Advertising ID permission (<code>com.google.android.gms.permission.AD_ID</code>) to support AdMob where permitted. You can opt out of personalized ads, reset, or delete your Advertising ID in Android <strong>Settings → Google → Ads</strong> (or Privacy settings, depending on your device).</li>
+      </ul>
     </section>
 
     <section id="account-deletion">
-      <h2>5. Deleting your account and data</h2>
+      <h2>6. Deleting your account and data</h2>
       <p>You can permanently delete your BellyHIIT account and all synced cloud workout data at any time directly inside the app:</p>
       <ul>
         <li>Open <strong>Progress → Account &amp; Sync → Delete account</strong> and confirm your password. Deletion immediately removes your account record, active sessions, and stored workout library.</li>
@@ -67,12 +78,12 @@
     </section>
 
     <section>
-      <h2>6. Children's privacy</h2>
+      <h2>7. Children's privacy</h2>
       <p>BellyHIIT is designed for general fitness audiences aged 13 and older and is not directed to children under 13. If you believe a child under 13 created a sync account, contact <a href="mailto:hello@bellyfed.com">hello@bellyfed.com</a> for immediate removal.</p>
     </section>
 
     <section>
-      <h2>7. Contact</h2>
+      <h2>8. Contact</h2>
       <p>For privacy questions or data requests, contact BellyFed Sdn. Bhd. at <a href="mailto:hello@bellyfed.com">hello@bellyfed.com</a> or visit our <a href="support.html">Support page</a>.</p>
     </section>
   </main>
